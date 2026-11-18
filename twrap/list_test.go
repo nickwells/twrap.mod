@@ -4,21 +4,11 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 	"github.com/nickwells/twrap.mod/twrap"
 )
 
-const (
-	testDataDir = "testdata"
-	listSubDir  = "list"
-)
-
-var gfcList = testhelper.GoldenFileCfg{
-	DirNames:               []string{testDataDir, listSubDir},
-	Sfx:                    "txt",
-	UpdFlagName:            "upd-list-files",
-	KeepBadResultsFlagName: "keep-bad-list-results",
-}
+var gfcList = testhelper.GoldenFileCfg{ID: "list"}
 
 func init() {
 	gfcList.AddUpdateFlag()
